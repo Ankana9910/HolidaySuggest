@@ -14,7 +14,7 @@ public class MCPTest {
 
         // 1. Configure the parameters to invoke your local JAR file as a subprocess
         ServerParameters params = ServerParameters.builder("java")
-            .args("-jar", "/Users/ankana/Downloads/MCPServer/target/MCPServer-0.0.1-SNAPSHOT.jar")
+            .args("-jar", "/Users/{username}/Downloads/MCPServer/target/MCPServer-0.0.1-SNAPSHOT.jar")
             .build();
 
         // 2. Initialize the standard Input/Output communication bridge
