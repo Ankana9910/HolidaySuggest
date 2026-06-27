@@ -13,7 +13,7 @@ public class ClientConfig {
             .baseUrl("https://api.weather.gov")
             .defaultHeader("Accept", "application/geo+json")
             .defaultHeader("User-Agent",
-                "WeatherApiClient/1.0 (strivetosurvive02@gmail.com)")
+                "WeatherApiClient/1.0 (youemail@ymail.com)")
             .build();
     }
 }
